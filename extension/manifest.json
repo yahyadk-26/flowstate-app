@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "FlowState Study Shield",
+  "version": "1.0.0",
+  "description": "Distraction-free study shield companion for the FlowState desktop app. Restricts browsing to allowed study sites while your focus timer is running.",
+  "action": {
+    "default_title": "FlowState Study Shield"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "webNavigation",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5174/*",
+    "http://localhost:5174/*",
+    "<all_urls>"
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}

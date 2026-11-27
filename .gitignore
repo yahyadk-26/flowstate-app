@@ -1,0 +1,6 @@
+node_modules/
+dist/
+release/
+.icon-ico/
+.DS_Store
+*.log
